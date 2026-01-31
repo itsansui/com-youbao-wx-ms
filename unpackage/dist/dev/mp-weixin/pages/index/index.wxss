@@ -1,0 +1,37 @@
+/* 水平间距 */
+/* 水平间距 */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #fff;
+}
+.logo-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.logo-box .logo {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+}
+.logo-box .app-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 40px;
+}
+.logo-box .loading-spinner {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+from {
+    transform: rotate(0deg);
+}
+to {
+    transform: rotate(360deg);
+}
+}

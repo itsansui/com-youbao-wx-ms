@@ -1,0 +1,1 @@
+<view class="container"><view class="logo-box"><image class="logo" src="{{a}}" mode="aspectFit"></image><text class="app-name">活动核销助手</text><view class="loading-spinner"><uni-icons wx:if="{{b}}" u-i="601ab12b-0" bind:__l="__l" u-p="{{b}}"></uni-icons></view></view></view>

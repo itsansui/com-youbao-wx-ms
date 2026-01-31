@@ -1,0 +1,10 @@
+/* 水平间距 */
+/* 水平间距 */
+.container {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+.form-box {
+  background: #fff;
+  padding: 15px;
+}

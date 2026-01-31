@@ -1,0 +1,102 @@
+/* 水平间距 */
+/* 水平间距 */
+.container {
+  padding: 20px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+.stats-header {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.stats-header .total-count {
+  margin-bottom: 15px;
+}
+.stats-header .total-count .label {
+  font-size: 14px;
+  color: #666;
+  display: block;
+}
+.stats-header .total-count .number {
+  font-size: 48px;
+  font-weight: bold;
+  color: #007aff;
+  line-height: 1.2;
+}
+.stats-header .total-count .total {
+  font-size: 14px;
+  color: #999;
+}
+.stats-header .progress-bar {
+  height: 10px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.stats-header .progress-bar .progress {
+  height: 100%;
+  background: #007aff;
+}
+.grid-stats {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.grid-stats .stat-card {
+  flex: 1;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.grid-stats .stat-card .num {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+.grid-stats .stat-card .desc {
+  font-size: 12px;
+  color: #666;
+}
+.chart-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.chart-section .section-title {
+  font-weight: bold;
+  margin-bottom: 15px;
+  display: block;
+}
+.chart-section .mock-chart {
+  height: 150px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 0 10px;
+  border-bottom: 1px solid #eee;
+}
+.chart-section .mock-chart .bar {
+  width: 30px;
+  background-color: #007aff;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  opacity: 0.8;
+}
+.chart-section .chart-labels {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px 0;
+}
+.chart-section .chart-labels text {
+  font-size: 12px;
+  color: #999;
+  width: 30px;
+  text-align: center;
+}
